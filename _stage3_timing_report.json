@@ -1,0 +1,241 @@
+{
+  "version": 1,
+  "page_count": 3,
+  "total_page_seconds": 48.5025,
+  "average_page_seconds": 16.1675,
+  "phase_totals_seconds": {
+    "media_svg": 30.1955,
+    "monetization": 17.429,
+    "content_assembly": 0.367,
+    "quality_write": 0.3362,
+    "internal_links": 0.0826,
+    "content_cleanup_final": 0.0802,
+    "youtube": 0.0102,
+    "content_cleanup_initial": 0.0015,
+    "preparation": 0.0003
+  },
+  "slowest_pages": [
+    {
+      "base_name": "Project_Blue_Book_and_official_US_4a4d27",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 18.4969,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0316,
+        "content_cleanup_final": 0.0257,
+        "media_svg": 10.4415,
+        "youtube": 0.0033,
+        "content_assembly": 0.1538,
+        "monetization": 7.722,
+        "quality_write": 0.1183
+      }
+    },
+    {
+      "base_name": "Project_Blue_Book_and_official_US_4a4d27_nara_blue_book_search_f687e3",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 15.6852,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0223,
+        "content_cleanup_final": 0.0238,
+        "media_svg": 9.8751,
+        "youtube": 0.0037,
+        "content_assembly": 0.1033,
+        "monetization": 5.5577,
+        "quality_write": 0.0987
+      }
+    },
+    {
+      "base_name": "Project_Blue_Book_and_official_US_4a4d27_blue_book_unidentified_cases_5a99e6",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 14.3204,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0287,
+        "content_cleanup_final": 0.0307,
+        "media_svg": 9.8789,
+        "youtube": 0.0032,
+        "content_assembly": 0.1099,
+        "monetization": 4.1493,
+        "quality_write": 0.1192
+      }
+    }
+  ],
+  "pages": [
+    {
+      "base_name": "Project_Blue_Book_and_official_US_4a4d27",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 18.4969,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0316,
+        "content_cleanup_final": 0.0257,
+        "media_svg": 10.4415,
+        "youtube": 0.0033,
+        "content_assembly": 0.1538,
+        "monetization": 7.722,
+        "quality_write": 0.1183
+      }
+    },
+    {
+      "base_name": "Project_Blue_Book_and_official_US_4a4d27_nara_blue_book_search_f687e3",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 15.6852,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0223,
+        "content_cleanup_final": 0.0238,
+        "media_svg": 9.8751,
+        "youtube": 0.0037,
+        "content_assembly": 0.1033,
+        "monetization": 5.5577,
+        "quality_write": 0.0987
+      }
+    },
+    {
+      "base_name": "Project_Blue_Book_and_official_US_4a4d27_blue_book_unidentified_cases_5a99e6",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 14.3204,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0287,
+        "content_cleanup_final": 0.0307,
+        "media_svg": 9.8789,
+        "youtube": 0.0032,
+        "content_assembly": 0.1099,
+        "monetization": 4.1493,
+        "quality_write": 0.1192
+      }
+    }
+  ],
+  "timed_pages": 3,
+  "denominator_scope": "timed_pages_only",
+  "parallel": {
+    "enabled": true,
+    "mode": "process",
+    "worker_count": 3,
+    "workers_raw": "auto",
+    "max_workers": 3,
+    "progress_interval_seconds": 60.0,
+    "queued_rebuild_pages": 3,
+    "reused_pages": 0,
+    "rebuilt_pages": 3,
+    "error_pages": 0,
+    "page_work_wall_seconds": 27.6432,
+    "rebuilt_pages_per_minute": 6.5116,
+    "queued_rebuild_pages_per_minute": 6.5116,
+    "apparent_page_work_speedup": 1.7546,
+    "worker_cpu_clock": "process",
+    "worker_cpu_seconds": 30.3438,
+    "worker_process_cpu_seconds": 30.3438,
+    "worker_thread_cpu_seconds": 30.3438,
+    "worker_cpu_to_wall_ratio": 1.0977,
+    "page_work_parallel_efficiency": 0.5849,
+    "worker_cpu_per_slot": 0.3659,
+    "youtube_cache_prepare": {
+      "entries": 11,
+      "updated": false,
+      "elapsed_seconds": 0.0007
+    },
+    "process_worker_diagnostics": {
+      "completed_pages": 3,
+      "successful_pages": 3,
+      "failed_pages": 0,
+      "worker_summary": {
+        "9484": {
+          "pages": 1,
+          "successes": 1,
+          "failures": 0,
+          "total_worker_seconds": 18.503,
+          "max_worker_seconds": 18.503,
+          "total_worker_process_cpu_seconds": 10.5625,
+          "total_worker_thread_cpu_seconds": 10.5625,
+          "total_worker_cpu_seconds": 10.5625,
+          "last_base_name": "Project_Blue_Book_and_official_US_4a4d27"
+        },
+        "58976": {
+          "pages": 1,
+          "successes": 1,
+          "failures": 0,
+          "total_worker_seconds": 15.6903,
+          "max_worker_seconds": 15.6903,
+          "total_worker_process_cpu_seconds": 9.8594,
+          "total_worker_thread_cpu_seconds": 9.8594,
+          "total_worker_cpu_seconds": 9.8594,
+          "last_base_name": "Project_Blue_Book_and_official_US_4a4d27_nara_blue_book_search_f687e3"
+        },
+        "35572": {
+          "pages": 1,
+          "successes": 1,
+          "failures": 0,
+          "total_worker_seconds": 14.3267,
+          "max_worker_seconds": 14.3267,
+          "total_worker_process_cpu_seconds": 9.9219,
+          "total_worker_thread_cpu_seconds": 9.9219,
+          "total_worker_cpu_seconds": 9.9219,
+          "last_base_name": "Project_Blue_Book_and_official_US_4a4d27_blue_book_unidentified_cases_5a99e6"
+        }
+      },
+      "slowest_worker_pages": [
+        {
+          "base_name": "Project_Blue_Book_and_official_US_4a4d27",
+          "level": 1,
+          "success": true,
+          "worker_pid": 9484,
+          "worker_duration_seconds": 18.503,
+          "worker_process_cpu_seconds": 10.5625,
+          "worker_thread_cpu_seconds": 10.5625,
+          "total_seconds": 18.4969,
+          "worker_started_at_utc": "2026-12-21T01:11:15.710620Z",
+          "worker_finished_at_utc": "2026-12-21T01:11:34.207535Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Project_Blue_Book_and_official_US_4a4d27_nara_blue_book_search_f687e3",
+          "level": 2,
+          "success": true,
+          "worker_pid": 58976,
+          "worker_duration_seconds": 15.6903,
+          "worker_process_cpu_seconds": 9.8594,
+          "worker_thread_cpu_seconds": 9.8594,
+          "total_seconds": 15.6852,
+          "worker_started_at_utc": "2026-12-21T01:11:19.832201Z",
+          "worker_finished_at_utc": "2026-12-21T01:11:35.517453Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Project_Blue_Book_and_official_US_4a4d27_blue_book_unidentified_cases_5a99e6",
+          "level": 2,
+          "success": true,
+          "worker_pid": 35572,
+          "worker_duration_seconds": 14.3267,
+          "worker_process_cpu_seconds": 9.9219,
+          "worker_thread_cpu_seconds": 9.9219,
+          "total_seconds": 14.3204,
+          "worker_started_at_utc": "2026-12-21T01:11:24.703579Z",
+          "worker_finished_at_utc": "2026-12-21T01:11:39.024077Z",
+          "result_merge_seconds": 0.0
+        }
+      ],
+      "cpu_clock": "process",
+      "worker_cpu_seconds": 30.3438,
+      "total_worker_cpu_seconds": 30.3438,
+      "worker_process_cpu_seconds": 30.3438,
+      "worker_thread_cpu_seconds": 30.3438,
+      "total_worker_process_cpu_seconds": 30.3438,
+      "total_worker_thread_cpu_seconds": 30.3438
+    }
+  }
+}

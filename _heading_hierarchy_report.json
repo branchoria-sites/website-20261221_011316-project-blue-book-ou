@@ -1,0 +1,371 @@
+{
+  "site_id": "l1-20261220-g-blue-book-ufo-archives",
+  "status": "measured",
+  "pages_read": 4,
+  "pages_with_violations": 0,
+  "total_violations": 0,
+  "pages": [
+    {
+      "path": "Project_Blue_Book_and_official_US_4a4d27.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Where Project Blue Book Files Live and What They Show",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 740,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 885,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What Blue Book was — and was not",
+            "position": 1866,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Where the records actually live",
+            "position": 7661,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How to search , request and verify",
+            "position": 14478,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the files cover — and the gaps that matter",
+            "position": 22911,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "A practical source hierarchy",
+            "position": 26749,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 32714,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Original 1935 German Spas Where Nature Cures Jupp Wiertz Art Deco Travel Poster",
+            "position": 38409,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "DAMIEN HIRST Where The Land Meets The Sea Poster signed Heni.",
+            "position": 43618,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Where Eagles Dare - 1968 Military Action / Adventure 30\" x 40\" UK Quad Poster",
+            "position": 48870,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Where Angels Go Trouble Follows ORIGINAL Quad Film Poster Rosalind Russell 1968",
+            "position": 54121,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 58190,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 14,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Project_Blue_Book_and_official_US_4a4d27_blue_book_unidentified_cases_5a99e6.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Do Project Blue Book's 701 Unidentified Cases Prove UFOs?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 445,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 590,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1588,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the 701 figure actually measures",
+            "position": 6755,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why the 701 sightings stayed unidentified",
+            "position": 17751,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The Condon Report and the Air Force's conclusion",
+            "position": 21667,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Roswell and cases outside Blue Book",
+            "position": 27506,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How to use the 701 in research",
+            "position": 31714,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 40071,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Forest UFO Sighting – Atmospheric Night Encounter Poster",
+            "position": 45781,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Vintage UFO SIGHTING Wall Art, Alien Abduction Poster, Sci-fi Bedroom UAP Decor",
+            "position": 51104,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Vintage ALIEN ABDUCTION Wall Art, Cryptid Sexy Sci-fi Poster, UFO Sighting Decor",
+            "position": 57418,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Vintage UFO SIGHTING Wall Art, Sci-Fi Alien Abduction Poster, UAP Cryptid Decor",
+            "position": 63745,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 68695,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 15,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Project_Blue_Book_and_official_US_4a4d27_index.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Project Blue Book and official US UFO records: All Topics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Explore Topics in Project Blue Book and official US UFO records",
+            "position": 67,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Project_Blue_Book_and_official_US_4a4d27_nara_blue_book_search_f687e3.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "How to Search Project Blue Book Files in the National Archives",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 398,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 2756,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 2901,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The shortest route into T1206",
+            "position": 4780,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Start with Record Group 341 and microfilm T1206",
+            "position": 8827,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Search the National Archives Catalog by case details",
+            "position": 13010,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "If the case is not online: request the reel, not the story",
+            "position": 15814,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Pitfalls that waste requests",
+            "position": 17783,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What a citable T1206 reference looks like",
+            "position": 21679,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 24094,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Project Blue Book Mini TV Show Poster Fridge Locker Magnet",
+            "position": 29871,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Project Blue Book 8x12 Metal TV Show Poster Sign",
+            "position": 34838,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Project Blue Book Movie Poster 18'' x 28'' ID",
+            "position": 39048,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Project Blue Book UFO Poster Retro Aviation 12x18",
+            "position": 43239,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 46646,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 16,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    }
+  ]
+}

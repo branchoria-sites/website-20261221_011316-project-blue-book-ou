@@ -1,0 +1,1639 @@
+{
+ "schema": "phoenix-knowledge/1",
+ "page_count": 3,
+ "source_count": 23,
+ "pages": [
+  {
+   "url": "/project-blue-book-and-official-us-ufo/",
+   "title": "Where Project Blue Book Files Live and What They Show",
+   "description": "Project Blue Book was the US Air Force’s public UFO investigation programme from 1952 to 1969, and its files are the core official US record of the subject...",
+   "word_count": 1066,
+   "section_count": 6,
+   "sections": [
+    {
+     "level": 2,
+     "text": "What Blue Book was — and was not"
+    },
+    {
+     "level": 2,
+     "text": "Where the records actually live"
+    },
+    {
+     "level": 2,
+     "text": "[How to search]({{ 'archives-search/' | relative_url }}), request and verify"
+    },
+    {
+     "level": 2,
+     "text": "What the files cover — and the gaps that matter"
+    },
+    {
+     "level": 2,
+     "text": "A practical source hierarchy"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 45,
+   "unique_sources": 12,
+   "modality_counts": {
+    "statement": 42,
+    "reported_fact": 3,
+    "speculation": 1
+   }
+  },
+  {
+   "url": "/do-project-blue-books-701-unidentified/",
+   "title": "Do Project Blue Book's 701 Unidentified Cases Prove UFOs?",
+   "description": "The Air Force left 701 sightings unidentified, but that total reflects incomplete case information rather than proof of extraterrestrial visitations.",
+   "word_count": 1557,
+   "section_count": 7,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "What the 701 figure actually measures"
+    },
+    {
+     "level": 2,
+     "text": "Why the 701 sightings stayed unidentified"
+    },
+    {
+     "level": 2,
+     "text": "The Condon Report and the Air Force's conclusion"
+    },
+    {
+     "level": 2,
+     "text": "Roswell and cases outside Blue Book"
+    },
+    {
+     "level": 2,
+     "text": "How to use the 701 in research"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 27,
+   "unique_sources": 8,
+   "modality_counts": {
+    "statement": 56,
+    "inference": 6,
+    "speculation": 2,
+    "reported_fact": 5,
+    "disputed": 1
+   }
+  },
+  {
+   "url": "/archives-search/",
+   "title": "How to Search Project Blue Book Files in the National Archives",
+   "description": "The National Archives holds the core Blue Book case files, and the practical route runs through Record Group 341 and microfilm T1206.",
+   "word_count": 1233,
+   "section_count": 8,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "The shortest route into T1206"
+    },
+    {
+     "level": 2,
+     "text": "Start with Record Group 341 and microfilm T1206"
+    },
+    {
+     "level": 2,
+     "text": "Search the National Archives Catalog by case details"
+    },
+    {
+     "level": 2,
+     "text": "If the case is not online: request the reel, not the story"
+    },
+    {
+     "level": 2,
+     "text": "Pitfalls that waste requests"
+    },
+    {
+     "level": 2,
+     "text": "What a citable T1206 reference looks like"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 25,
+   "unique_sources": 6,
+   "modality_counts": {
+    "statement": 58,
+    "reported_fact": 3,
+    "inference": 1
+   }
+  }
+ ],
+ "sources": [
+  {
+   "href": "https://www.archives.gov/research/military/air-force/ufos",
+   "label": "Project BLUE BOOK - Unidentified Flying Objects",
+   "domain": "archives.gov",
+   "cited_by": 25
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/Project_Blue_Book",
+   "label": "Project Blue Book",
+   "domain": "en.wikipedia.org",
+   "cited_by": 11
+  },
+  {
+   "href": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/source/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "label": "US Air Force, \"Unidentified Flying Objects and Air Force Project Blue Book,\" fact sheet, https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/source/unidentified-flying-objects-and-air-force-project-blue-book/ (accessed December 21, 2026",
+   "domain": "af.mil",
+   "cited_by": 9
+  },
+  {
+   "href": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "label": "Unidentified Flying Objects and Air Force Project Blue Book",
+   "domain": "af.mil",
+   "cited_by": 7
+  },
+  {
+   "href": "https://vault.fbi.gov/Project%20Blue%20Book%20%28UFO%29",
+   "label": "Project Blue Book (UFO",
+   "domain": "vault.fbi.gov",
+   "cited_by": 6
+  },
+  {
+   "href": "https://archive.org/details/nara-pbb",
+   "label": "Project Blue Book NARA Microfilm Reels",
+   "domain": "archive.org",
+   "cited_by": 5
+  },
+  {
+   "href": "https://archive.org/details/roll1_BlueBook_nara/?view=theater",
+   "label": "Project BLUE BOOK (roll 1",
+   "domain": "archive.org",
+   "cited_by": 5
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/The_Black_Vault",
+   "label": "The Black Vault",
+   "domain": "en.wikipedia.org",
+   "cited_by": 4
+  },
+  {
+   "href": "https://www.osi.af.mil/News/Features/Display/Article/2302429/project-blue-book-part-1-ufo-reports/",
+   "label": "Project Blue Book Part 1 (UFO Reports",
+   "domain": "osi.af.mil",
+   "cited_by": 3
+  },
+  {
+   "href": "https://vault.fbi.gov/Project%20Blue%20Book%20%28UFO%29%20/Project%20Blue%20Book%20%28UFO%29%20Part%2001%20%28Final%29/view",
+   "label": "Project Blue Book (UFO) Part 01 (Final",
+   "domain": "vault.fbi.gov",
+   "cited_by": 3
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/Investigation_of_UFO_reports_by_the_United_States_government",
+   "label": "Investigation of UFO reports by the United States government",
+   "domain": "en.wikipedia.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/Roswell_incident",
+   "label": "Roswell incident",
+   "domain": "en.wikipedia.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://www.archives.gov/foia/ufos.html",
+   "label": "Project BLUE BOOK - Unidentified Flying Objects",
+   "domain": "archives.gov",
+   "cited_by": 2
+  },
+  {
+   "href": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Project_Blue_Book%2C_BBA-PBSR1-300.pdf",
+   "label": "Project Blue Book, BBA-PBSR1-300",
+   "domain": "upload.wikimedia.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/United_States_UFO_files",
+   "label": "United States UFO files",
+   "domain": "en.wikipedia.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://ia800906.us.archive.org/18/items/nara-pbb/NARA-PBB1_text.pdf",
+   "label": "NARA-PBB1_text.pdf",
+   "domain": "ia800906.us.archive.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://www.nsa.gov/portals/75/documents/news-features/declassified-documents/ufo/usaf_fact_sheet_95_03.pdf",
+   "label": "National Security Agency, \"USAF Fact Sheet 95-03,\" https://www.nsa.gov/portals/75/documents/news-features/declassified-documents/ufo/usaf_fact_sheet_95_03.pdf (accessed December 21, 2026",
+   "domain": "nsa.gov",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.pararational.com/encyclopedia/project-blue-book/",
+   "label": "Pararational, \"Project Blue Book: 701 UFO Cases the Air Force Couldn't Explain,\" https://www.pararational.com/encyclopedia/project-blue-book/ (accessed December 21, 2026",
+   "domain": "pararational.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://uapedia.ai/wiki/project-blue-book-the-file-cabinet-that-shaped-uap-history/",
+   "label": "UAPedia, \"Project Blue Book: The File Cabinet That Shaped UAP History,\" https://uapedia.ai/wiki/project-blue-book-the-file-cabinet-that-shaped-uap-history/ (accessed December 21, 2026",
+   "domain": "uapedia.ai",
+   "cited_by": 1
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+   "label": "Wikipedia, \"List of reported UFO sightings,\" https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings (accessed December 21, 2026",
+   "domain": "en.wikipedia.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://iagomorrow.substack.com/p/supplementary-project-blue-book-the",
+   "label": "Iago Tomorrow, \"SUPPLEMENTARY — Project Blue Book: The Complete Summary of Unexplained Cases,\" Substack, https://iagomorrow.substack.com/p/supplementary-project-blue-book-the (accessed December 21, 2026",
+   "domain": "iagomorrow.substack.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://r2.uap-archives.com/d/ca0d462935df80caf383948578a70ae4c6499fdcaae2eeada8d5b99007baf129.pdf",
+   "label": "PDF on uap-archives.com",
+   "domain": "r2.uap-archives.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://r2.uap-archives.com/d/7c54d2335cc604e19be926d799b89e4a535464b179dbbb6169749a2ed4d3b227.pdf",
+   "label": "PDF on uap-archives.com",
+   "domain": "r2.uap-archives.com",
+   "cited_by": 1
+  }
+ ],
+ "claims": [
+  {
+   "page": "/project-blue-book-and-official-us-ufo/",
+   "text": "It followed earlier Air Force efforts, including Project Sign and Project Grudge, and became the best-known public face of the Air Force’s UFO work .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": [
+    {
+     "marker": 7,
+     "href": "https://en.wikipedia.org/wiki/Investigation_of_UFO_reports_by_the_United_States_government",
+     "domain": "en.wikipedia.org",
+     "label": "Investigation of UFO reports by the United States government"
+    }
+   ]
+  },
+  {
+   "page": "/project-blue-book-and-official-us-ufo/",
+   "text": "The Air Force’s own fact sheet states that from 1947 to 1969 the Air Force investigated 12,618 UFO sightings, of which 701 remained unidentified; Blue Book itself ran from 1952 to 1969 and was terminated in 1969 .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/",
+     "domain": "af.mil",
+     "label": "Unidentified Flying Objects and Air Force Project Blue Book"
+    }
+   ]
+  },
+  {
+   "page": "/project-blue-book-and-official-us-ufo/",
+   "text": "The programme ended after the University of Colorado UFO study known as the Condon Report .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": [
+    {
+     "marker": 6,
+     "href": "https://en.wikipedia.org/wiki/Project_Blue_Book",
+     "domain": "en.wikipedia.org",
+     "label": "Project Blue Book"
+    }
+   ]
+  },
+  {
+   "page": "/project-blue-book-and-official-us-ufo/",
+   "text": "The Air Force fact sheet’s position is that the Air Force found no evidence that any UFO sighting was a threat to national security or represented technology beyond modern scientific knowledge .",
+   "modality": "reported_fact",
+   "markers": [
+    3
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/",
+     "domain": "af.mil",
+     "label": "Unidentified Flying Objects and Air Force Project Blue Book"
+    }
+   ]
+  },
+  {
+   "page": "/project-blue-book-and-official-us-ufo/",
+   "text": "That does not mean every case was solved: the 701 unresolved cases are the Air Force’s own count of sightings it could not identify, not a count of extraterrestrial craft .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/",
+     "domain": "af.mil",
+     "label": "Unidentified Flying Objects and Air Force Project Blue Book"
+    }
+   ]
+  },
+  {
+   "page": "/project-blue-book-and-official-us-ufo/",
+   "text": "Blue Book also was not a universal register of every UFO story in the United States; it was the Air Force’s case-review and record-keeping programme for reports that reached it .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "Project BLUE BOOK - Unidentified Flying Objects"
+    }
+   ]
+  },
+  {
+   "page": "/project-blue-book-and-official-us-ufo/",
+   "text": "The Roswell incident dates from 1947, five years before Blue Book began, so it should not be treated as a Blue Book case file .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": [
+    {
+     "marker": 9,
+     "href": "https://en.wikipedia.org/wiki/Roswell_incident",
+     "domain": "en.wikipedia.org",
+     "label": "Roswell incident"
+    }
+   ]
+  },
+  {
+   "page": "/project-blue-book-and-official-us-ufo/",
+   "text": "Air Force, and points researchers to the microfilm publication T1206, Project Blue Book, 1952–1969 .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "Project BLUE BOOK - Unidentified Flying Objects"
+    }
+   ]
+  },
+  {
+   "page": "/project-blue-book-and-official-us-ufo/",
+   "text": "The page also connects the researcher to the National Archives Catalog, which is where digitised items and catalogue descriptions are searched .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "Project BLUE BOOK - Unidentified Flying Objects"
+    }
+   ]
+  },
+  {
+   "page": "/project-blue-book-and-official-us-ufo/",
+   "text": "The Archives’ FOIA-oriented UFO page provides a second access route and is useful when making a reference or Freedom of Information request .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://www.archives.gov/foia/ufos.html",
+     "domain": "archives.gov",
+     "label": "Project BLUE BOOK - Unidentified Flying Objects"
+    }
+   ]
+  },
+  {
+   "page": "/project-blue-book-and-official-us-ufo/",
+   "text": "The Air Force’s public fact sheet is an official summary, not the case files themselves .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/",
+     "domain": "af.mil",
+     "label": "Unidentified Flying Objects and Air Force Project Blue Book"
+    }
+   ]
+  },
+  {
+   "page": "/project-blue-book-and-official-us-ufo/",
+   "text": "The Air Force Office of Special Investigations also publishes a historical feature on Blue Book that is useful for official context, but it should likewise be read as an official account rather than as a substitute for the archival record .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": [
+    {
+     "marker": 11,
+     "href": "https://www.osi.af.mil/News/Features/Display/Article/2302429/project-blue-book-part-1-ufo-reports/",
+     "domain": "osi.af.mil",
+     "label": "Project Blue Book Part 1 (UFO Reports"
+    }
+   ]
+  },
+  {
+   "page": "/project-blue-book-and-official-us-ufo/",
+   "text": "Its “Project Blue Book (UFO)” page presents FBI material in part files , and Part 01 is viewable online .",
+   "modality": "statement",
+   "markers": [
+    4,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://vault.fbi.gov/Project%20Blue%20Book%20%28UFO%29",
+     "domain": "vault.fbi.gov",
+     "label": "Project Blue Book (UFO"
+    },
+    {
+     "marker": 5,
+     "href": "https://vault.fbi.gov/Project%20Blue%20Book%20%28UFO%29%20/Project%20Blue%20Book%20%28UFO%29%20Part%2001%20%28Final%29/view",
+     "domain": "vault.fbi.gov",
+     "label": "Project Blue Book (UFO) Part 01 (Final"
+    }
+   ]
+  },
+  {
+   "page": "/project-blue-book-and-official-us-ufo/",
+   "text": "That is an FBI records release, not the Air Force’s complete Blue Book case file, so it should be used for FBI correspondence and copies and cross-checked against NARA .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://vault.fbi.gov/Project%20Blue%20Book%20%28UFO%29",
+     "domain": "vault.fbi.gov",
+     "label": "Project Blue Book (UFO"
+    }
+   ]
+  },
+  {
+   "page": "/project-blue-book-and-official-us-ufo/",
+   "text": "The same caution applies to third-party mirrors: a scanned Blue Book report such as BBA-PBSR1-300 is available as a Wikimedia Commons PDF, which is convenient for reading but should be treated as a convenience copy and checked against the NARA record for provenance .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": [
+    {
+     "marker": 12,
+     "href": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Project_Blue_Book%2C_BBA-PBSR1-300.pdf",
+     "domain": "upload.wikimedia.org",
+     "label": "Project Blue Book, BBA-PBSR1-300"
+    }
+   ]
+  },
+  {
+   "page": "/project-blue-book-and-official-us-ufo/",
+   "text": "Start with the NARA Project Blue Book page and note the two archival handles it gives: Record Group 341 and microfilm publication T1206 .",
+   "modality": "reported_fact",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "Project BLUE BOOK - Unidentified Flying Objects"
+    }
+   ]
+  },
+  {
+   "page": "/project-blue-book-and-official-us-ufo/",
+   "text": "Do not invent reel, folder or case numbers; take them from the Catalogue record or the microfilm publication .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "Project BLUE BOOK - Unidentified Flying Objects"
+    }
+   ]
+  },
+  {
+   "page": "/project-blue-book-and-official-us-ufo/",
+   "text": "The NARA page is the finding aid; the Catalogue is the item-level search surface .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "Project BLUE BOOK - Unidentified Flying Objects"
+    }
+   ]
+  },
+  {
+   "page": "/project-blue-book-and-official-us-ufo/",
+   "text": "Use the Air Force fact sheet for the official totals and conclusions, and the AFOSI feature for official historical context .",
+   "modality": "statement",
+   "markers": [
+    3,
+    11
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/",
+     "domain": "af.mil",
+     "label": "Unidentified Flying Objects and Air Force Project Blue Book"
+    },
+    {
+     "marker": 11,
+     "href": "https://www.osi.af.mil/News/Features/Display/Article/2302429/project-blue-book-part-1-ufo-reports/",
+     "domain": "osi.af.mil",
+     "label": "Project Blue Book Part 1 (UFO Reports"
+    }
+   ]
+  },
+  {
+   "page": "/project-blue-book-and-official-us-ufo/",
+   "text": "Check the FBI Vault’s part files for FBI copies and correspondence, but do not assume that an FBI file is the full Blue Book file .",
+   "modality": "statement",
+   "markers": [
+    4,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://vault.fbi.gov/Project%20Blue%20Book%20%28UFO%29",
+     "domain": "vault.fbi.gov",
+     "label": "Project Blue Book (UFO"
+    },
+    {
+     "marker": 5,
+     "href": "https://vault.fbi.gov/Project%20Blue%20Book%20%28UFO%29%20/Project%20Blue%20Book%20%28UFO%29%20Part%2001%20%28Final%29/view",
+     "domain": "vault.fbi.gov",
+     "label": "Project Blue Book (UFO) Part 01 (Final"
+    }
+   ]
+  },
+  {
+   "page": "/project-blue-book-and-official-us-ufo/",
+   "text": "Use The Black Vault as a secondary index of declassified documents obtained through FOIA, and verify any document against the agency or NARA record before citing it as official .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": [
+    {
+     "marker": 10,
+     "href": "https://en.wikipedia.org/wiki/The_Black_Vault",
+     "domain": "en.wikipedia.org",
+     "label": "The Black Vault"
+    }
+   ]
+  },
+  {
+   "page": "/project-blue-book-and-official-us-ufo/",
+   "text": "For material that is not digitised, use the NARA FOIA and reference route and cite the record group, microfilm publication and catalogue identifier you actually found .",
+   "modality": "reported_fact",
+   "markers": [
+    2
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://www.archives.gov/foia/ufos.html",
+     "domain": "archives.gov",
+     "label": "Project BLUE BOOK - Unidentified Flying Objects"
+    }
+   ]
+  },
+  {
+   "page": "/project-blue-book-and-official-us-ufo/",
+   "text": "A useful rule is to separate three layers: the archival record (NARA’s Air Force files and microfilm), other agencies’ records (the FBI Vault), and official or private summaries and indexes (Air Force fact sheets, AFOSI features, The Black Vault and encyclopaedic overviews) .",
+   "modality": "statement",
+   "markers": [
+    1,
+    4,
+    10
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "Project BLUE BOOK - Unidentified Flying Objects"
+    },
+    {
+     "marker": 4,
+     "href": "https://vault.fbi.gov/Project%20Blue%20Book%20%28UFO%29",
+     "domain": "vault.fbi.gov",
+     "label": "Project Blue Book (UFO"
+    },
+    {
+     "marker": 10,
+     "href": "https://en.wikipedia.org/wiki/The_Black_Vault",
+     "domain": "en.wikipedia.org",
+     "label": "The Black Vault"
+    }
+   ]
+  },
+  {
+   "page": "/project-blue-book-and-official-us-ufo/",
+   "text": "Official US UFO files are spread across agencies and are not a single database .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": [
+    {
+     "marker": 8,
+     "href": "https://en.wikipedia.org/wiki/United_States_UFO_files",
+     "domain": "en.wikipedia.org",
+     "label": "United States UFO files"
+    }
+   ]
+  },
+  {
+   "page": "/project-blue-book-and-official-us-ufo/",
+   "text": "The Blue Book collection is strongest on the Air Force’s own case handling: reports, evaluations, correspondence and administrative records relating to sightings that reached the programme .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "Project BLUE BOOK - Unidentified Flying Objects"
+    }
+   ]
+  },
+  {
+   "page": "/project-blue-book-and-official-us-ufo/",
+   "text": "It is not a complete record of every UFO claim, and the FBI Vault file is not a substitute for it .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://vault.fbi.gov/Project%20Blue%20Book%20%28UFO%29",
+     "domain": "vault.fbi.gov",
+     "label": "Project Blue Book (UFO"
+    }
+   ]
+  },
+  {
+   "page": "/project-blue-book-and-official-us-ufo/",
+   "text": "The 701 unidentified cases remain the most cited gap, but “unidentified” means the available information did not yield a confident identification; it does not by itself establish an extraordinary explanation .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/",
+     "domain": "af.mil",
+     "label": "Unidentified Flying Objects and Air Force Project Blue Book"
+    }
+   ]
+  },
+  {
+   "page": "/project-blue-book-and-official-us-ufo/",
+   "text": "Some material is available as microfilm or catalogue descriptions rather than as immediately readable digitised files, so a catalogue search may be the end of one step rather than the end of the research .",
+   "modality": "speculation",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "Project BLUE BOOK - Unidentified Flying Objects"
+    }
+   ]
+  },
+  {
+   "page": "/project-blue-book-and-official-us-ufo/",
+   "text": "Private mirrors and FOIA archives can be incomplete, duplicated or detached from their original file context .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": [
+    {
+     "marker": 10,
+     "href": "https://en.wikipedia.org/wiki/The_Black_Vault",
+     "domain": "en.wikipedia.org",
+     "label": "The Black Vault"
+    }
+   ]
+  },
+  {
+   "page": "/project-blue-book-and-official-us-ufo/",
+   "text": "And famous cases can sit outside the programme’s dates: Roswell is the clearest example .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": [
+    {
+     "marker": 9,
+     "href": "https://en.wikipedia.org/wiki/Roswell_incident",
+     "domain": "en.wikipedia.org",
+     "label": "Roswell incident"
+    }
+   ]
+  },
+  {
+   "page": "/project-blue-book-and-official-us-ufo/",
+   "text": "Primary archival finding aid: NARA’s Project Blue Book page, Record Group 341 and microfilm publication T1206 .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "Project BLUE BOOK - Unidentified Flying Objects"
+    }
+   ]
+  },
+  {
+   "page": "/project-blue-book-and-official-us-ufo/",
+   "text": "Primary agency file release: FBI Vault’s Project Blue Book part files, used for FBI material and cross-checked against NARA .",
+   "modality": "statement",
+   "markers": [
+    4,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://vault.fbi.gov/Project%20Blue%20Book%20%28UFO%29",
+     "domain": "vault.fbi.gov",
+     "label": "Project Blue Book (UFO"
+    },
+    {
+     "marker": 5,
+     "href": "https://vault.fbi.gov/Project%20Blue%20Book%20%28UFO%29%20/Project%20Blue%20Book%20%28UFO%29%20Part%2001%20%28Final%29/view",
+     "domain": "vault.fbi.gov",
+     "label": "Project Blue Book (UFO) Part 01 (Final"
+    }
+   ]
+  },
+  {
+   "page": "/project-blue-book-and-official-us-ufo/",
+   "text": "Official summary: Air Force fact sheet and AFOSI historical feature, useful for totals, dates and the official conclusion .",
+   "modality": "statement",
+   "markers": [
+    3,
+    11
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/",
+     "domain": "af.mil",
+     "label": "Unidentified Flying Objects and Air Force Project Blue Book"
+    },
+    {
+     "marker": 11,
+     "href": "https://www.osi.af.mil/News/Features/Display/Article/2302429/project-blue-book-part-1-ufo-reports/",
+     "domain": "osi.af.mil",
+     "label": "Project Blue Book Part 1 (UFO Reports"
+    }
+   ]
+  },
+  {
+   "page": "/project-blue-book-and-official-us-ufo/",
+   "text": "Secondary index or mirror: The Black Vault and Wikimedia Commons scans, useful for discovery but not authoritative in themselves .",
+   "modality": "statement",
+   "markers": [
+    10,
+    12
+   ],
+   "refs": [
+    {
+     "marker": 10,
+     "href": "https://en.wikipedia.org/wiki/The_Black_Vault",
+     "domain": "en.wikipedia.org",
+     "label": "The Black Vault"
+    },
+    {
+     "marker": 12,
+     "href": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Project_Blue_Book%2C_BBA-PBSR1-300.pdf",
+     "domain": "upload.wikimedia.org",
+     "label": "Project Blue Book, BBA-PBSR1-300"
+    }
+   ]
+  },
+  {
+   "page": "/project-blue-book-and-official-us-ufo/",
+   "text": "Background overview: Wikipedia’s Project Blue Book, US UFO files and government-investigation pages, useful for chronology and orientation but not a substitute for the records .",
+   "modality": "statement",
+   "markers": [
+    6,
+    7,
+    8
+   ],
+   "refs": [
+    {
+     "marker": 6,
+     "href": "https://en.wikipedia.org/wiki/Project_Blue_Book",
+     "domain": "en.wikipedia.org",
+     "label": "Project Blue Book"
+    },
+    {
+     "marker": 7,
+     "href": "https://en.wikipedia.org/wiki/Investigation_of_UFO_reports_by_the_United_States_government",
+     "domain": "en.wikipedia.org",
+     "label": "Investigation of UFO reports by the United States government"
+    },
+    {
+     "marker": 8,
+     "href": "https://en.wikipedia.org/wiki/United_States_UFO_files",
+     "domain": "en.wikipedia.org",
+     "label": "United States UFO files"
+    }
+   ]
+  },
+  {
+   "page": "/do-project-blue-books-701-unidentified/",
+   "text": "The US Air Force says that from 1947 to 1969 it investigated 12,618 UFO reports and that 701 remained unidentified .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/source/unidentified-flying-objects-and-air-force-project-blue-book/",
+     "domain": "af.mil",
+     "label": "US Air Force, \"Unidentified Flying Objects and Air Force Project Blue Book,\" fact sheet, https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/source/unidentified-flying-objects-and-air-force-project-blue-book/ (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/do-project-blue-books-701-unidentified/",
+   "text": "Its official conclusion was that no investigated report demonstrated a threat to national security, technology beyond contemporary science, or an extraterrestrial vehicle .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/source/unidentified-flying-objects-and-air-force-project-blue-book/",
+     "domain": "af.mil",
+     "label": "US Air Force, \"Unidentified Flying Objects and Air Force Project Blue Book,\" fact sheet, https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/source/unidentified-flying-objects-and-air-force-project-blue-book/ (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/do-project-blue-books-701-unidentified/",
+   "text": "The distinction matters because the figure is often quoted as though it were a body of 701 strong cases; in practice it combines reports with very different amounts of evidence, investigation and documentation .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "National Archives, \"Project BLUE BOOK – Unidentified Flying Objects,\" https://www.archives.gov/research/military/air-force/ufos (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/do-project-blue-books-701-unidentified/",
+   "text": "Project Blue Book is conventionally dated from 1952 to 1969, but the official 12,618/701 tally is dated from 1947 to 1969 .",
+   "modality": "statement",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/source/unidentified-flying-objects-and-air-force-project-blue-book/",
+     "domain": "af.mil",
+     "label": "US Air Force, \"Unidentified Flying Objects and Air Force Project Blue Book,\" fact sheet, https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/source/unidentified-flying-objects-and-air-force-project-blue-book/ (accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://en.wikipedia.org/wiki/Project_Blue_Book",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, \"Project Blue Book,\" https://en.wikipedia.org/wiki/Project_Blue_Book (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/do-project-blue-books-701-unidentified/",
+   "text": "That mismatch matters: \"Blue Book's 701\" is shorthand for the Air Force's broader UFO caseload, including material inherited from earlier Air Force projects, as summarised in its public fact sheet .",
+   "modality": "statement",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/source/unidentified-flying-objects-and-air-force-project-blue-book/",
+     "domain": "af.mil",
+     "label": "US Air Force, \"Unidentified Flying Objects and Air Force Project Blue Book,\" fact sheet, https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/source/unidentified-flying-objects-and-air-force-project-blue-book/ (accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://en.wikipedia.org/wiki/Project_Blue_Book",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, \"Project Blue Book,\" https://en.wikipedia.org/wiki/Project_Blue_Book (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/do-project-blue-books-701-unidentified/",
+   "text": "The 701 represents about 5.6% of the total; the other reports were assigned conventional explanations or otherwise closed .",
+   "modality": "inference",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/source/unidentified-flying-objects-and-air-force-project-blue-book/",
+     "domain": "af.mil",
+     "label": "US Air Force, \"Unidentified Flying Objects and Air Force Project Blue Book,\" fact sheet, https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/source/unidentified-flying-objects-and-air-force-project-blue-book/ (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/do-project-blue-books-701-unidentified/",
+   "text": "The same fact sheet is also preserved as USAF Fact Sheet 95-03 in the National Security Agency's declassified-documents collection .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://www.nsa.gov/portals/75/documents/news-features/declassified-documents/ufo/usaf_fact_sheet_95_03.pdf",
+     "domain": "nsa.gov",
+     "label": "National Security Agency, \"USAF Fact Sheet 95-03,\" https://www.nsa.gov/portals/75/documents/news-features/declassified-documents/ufo/usaf_fact_sheet_95_03.pdf (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/do-project-blue-books-701-unidentified/",
+   "text": "It says there has been no evidence that sightings placed in the \"unidentified\" category represent technology beyond present-day scientific knowledge or are extraterrestrial vehicles .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/source/unidentified-flying-objects-and-air-force-project-blue-book/",
+     "domain": "af.mil",
+     "label": "US Air Force, \"Unidentified Flying Objects and Air Force Project Blue Book,\" fact sheet, https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/source/unidentified-flying-objects-and-air-force-project-blue-book/ (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/do-project-blue-books-701-unidentified/",
+   "text": "Popular treatments often shorten this to \"701 UFO cases the Air Force couldn't explain\" .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": [
+    {
+     "marker": 7,
+     "href": "https://www.pararational.com/encyclopedia/project-blue-book/",
+     "domain": "pararational.com",
+     "label": "Pararational, \"Project Blue Book: 701 UFO Cases the Air Force Couldn't Explain,\" https://www.pararational.com/encyclopedia/project-blue-book/ (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/do-project-blue-books-701-unidentified/",
+   "text": "Later UAP histories sometimes treat Blue Book as a foundational file cabinet, but it was an official case-review system, not a laboratory dataset .",
+   "modality": "reported_fact",
+   "markers": [
+    6
+   ],
+   "refs": [
+    {
+     "marker": 6,
+     "href": "https://uapedia.ai/wiki/project-blue-book-the-file-cabinet-that-shaped-uap-history/",
+     "domain": "uapedia.ai",
+     "label": "UAPedia, \"Project Blue Book: The File Cabinet That Shaped UAP History,\" https://uapedia.ai/wiki/project-blue-book-the-file-cabinet-that-shaped-uap-history/ (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/do-project-blue-books-701-unidentified/",
+   "text": "The National Archives describes the Blue Book holdings as case files, administrative records and microfilm, with material arranged as working files rather than as a single standardised scientific database .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "National Archives, \"Project BLUE BOOK – Unidentified Flying Objects,\" https://www.archives.gov/research/military/air-force/ufos (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/do-project-blue-books-701-unidentified/",
+   "text": "It concluded that there was no evidence that UFOs were extraterrestrial, no evidence that they posed a security threat, and no scientific reason to expect that more extensive Air Force investigation would produce a major advance .",
+   "modality": "reported_fact",
+   "markers": [
+    4
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://en.wikipedia.org/wiki/Project_Blue_Book",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, \"Project Blue Book,\" https://en.wikipedia.org/wiki/Project_Blue_Book (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/do-project-blue-books-701-unidentified/",
+   "text": "The Air Force's fact sheet says the decision to discontinue UFO investigations rested on the Colorado report, a review of that report by the National Academy of Sciences, earlier UFO studies, and the Air Force's own investigative experience .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/source/unidentified-flying-objects-and-air-force-project-blue-book/",
+     "domain": "af.mil",
+     "label": "US Air Force, \"Unidentified Flying Objects and Air Force Project Blue Book,\" fact sheet, https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/source/unidentified-flying-objects-and-air-force-project-blue-book/ (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/do-project-blue-books-701-unidentified/",
+   "text": "Project Blue Book was terminated in 1969 .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://en.wikipedia.org/wiki/Project_Blue_Book",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, \"Project Blue Book,\" https://en.wikipedia.org/wiki/Project_Blue_Book (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/do-project-blue-books-701-unidentified/",
+   "text": "Critics argued that its summary was more negative than the case material warranted and that parts of the study were poorly handled; some staff members left the project .",
+   "modality": "disputed",
+   "markers": [
+    4
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://en.wikipedia.org/wiki/Project_Blue_Book",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, \"Project Blue Book,\" https://en.wikipedia.org/wiki/Project_Blue_Book (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/do-project-blue-books-701-unidentified/",
+   "text": "The Roswell incident is dated to 1947, five years before Blue Book began in 1952 .",
+   "modality": "statement",
+   "markers": [
+    4,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://en.wikipedia.org/wiki/Project_Blue_Book",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, \"Project Blue Book,\" https://en.wikipedia.org/wiki/Project_Blue_Book (accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, \"List of reported UFO sightings,\" https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/do-project-blue-books-701-unidentified/",
+   "text": "Reports made after Blue Book closed in 1969 are outside the count, as are incidents handled primarily through other records channels .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://en.wikipedia.org/wiki/Project_Blue_Book",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, \"Project Blue Book,\" https://en.wikipedia.org/wiki/Project_Blue_Book (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/do-project-blue-books-701-unidentified/",
+   "text": "Researchers can start with the official fact sheet for the denominator and the Air Force's stated conclusion , then use the National Archives' Project Blue Book page to locate the case files, Record Group 341 and microfilm publication T1206 .",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/source/unidentified-flying-objects-and-air-force-project-blue-book/",
+     "domain": "af.mil",
+     "label": "US Air Force, \"Unidentified Flying Objects and Air Force Project Blue Book,\" fact sheet, https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/source/unidentified-flying-objects-and-air-force-project-blue-book/ (accessed December 21, 2026"
+    },
+    {
+     "marker": 2,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "National Archives, \"Project BLUE BOOK – Unidentified Flying Objects,\" https://www.archives.gov/research/military/air-force/ufos (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/do-project-blue-books-701-unidentified/",
+   "text": "Treat 12,618 investigated and 701 unidentified as the Air Force's 1947–1969 summary, not as 701 equally strong cases .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/source/unidentified-flying-objects-and-air-force-project-blue-book/",
+     "domain": "af.mil",
+     "label": "US Air Force, \"Unidentified Flying Objects and Air Force Project Blue Book,\" fact sheet, https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/source/unidentified-flying-objects-and-air-force-project-blue-book/ (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/do-project-blue-books-701-unidentified/",
+   "text": "Use the National Archives finding aid and catalogue records to locate the case, and note whether the material is digitised or available only on microfilm .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "National Archives, \"Project BLUE BOOK – Unidentified Flying Objects,\" https://www.archives.gov/research/military/air-force/ufos (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/do-project-blue-books-701-unidentified/",
+   "text": "The Condon Report and later historical discussions can add context, but they did not re-adjudicate every one of the 701 files .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://en.wikipedia.org/wiki/Project_Blue_Book",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, \"Project Blue Book,\" https://en.wikipedia.org/wiki/Project_Blue_Book (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/do-project-blue-books-701-unidentified/",
+   "text": "A privately compiled \"complete\" list of the 701 may help identify case names or files, but it is a secondary index and needs checking against the National Archives record .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": [
+    {
+     "marker": 8,
+     "href": "https://iagomorrow.substack.com/p/supplementary-project-blue-book-the",
+     "domain": "iagomorrow.substack.com",
+     "label": "Iago Tomorrow, \"SUPPLEMENTARY — Project Blue Book: The Complete Summary of Unexplained Cases,\" Substack, https://iagomorrow.substack.com/p/supplementary-project-blue-book-the (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/archives-search/",
+   "text": "Air Force, and microfilm publication T1206, Project Blue Book, 1952–1969 — then search the National Archives Catalog for the case and order the relevant reel or file if it is not digitised .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "Project BLUE BOOK - Unidentified Flying Objects"
+    }
+   ]
+  },
+  {
+   "page": "/archives-search/",
+   "text": "Treat Internet Archive items labelled Project Blue Book NARA Microfilm Reels and roll 1 as convenience copies for discovery, not as the official record, and verify any reel or case number against NARA .",
+   "modality": "statement",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://archive.org/details/nara-pbb",
+     "domain": "archive.org",
+     "label": "Project Blue Book NARA Microfilm Reels"
+    },
+    {
+     "marker": 3,
+     "href": "https://archive.org/details/roll1_BlueBook_nara/?view=theater",
+     "domain": "archive.org",
+     "label": "Project BLUE BOOK (roll 1"
+    }
+   ]
+  },
+  {
+   "page": "/archives-search/",
+   "text": "Open the NARA Project Blue Book research page and use it as the finding aid .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "Project BLUE BOOK - Unidentified Flying Objects"
+    }
+   ]
+  },
+  {
+   "page": "/archives-search/",
+   "text": "Confirm them on the page before making a request .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "Project BLUE BOOK - Unidentified Flying Objects"
+    }
+   ]
+  },
+  {
+   "page": "/archives-search/",
+   "text": "The Catalog is the item-level search surface; the research page is the orientation layer .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "Project BLUE BOOK - Unidentified Flying Objects"
+    }
+   ]
+  },
+  {
+   "page": "/archives-search/",
+   "text": "If it is not digitised, request the reel or file through NARA’s reference route, quoting Record Group 341, T1206 and the case details you have .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "Project BLUE BOOK - Unidentified Flying Objects"
+    }
+   ]
+  },
+  {
+   "page": "/archives-search/",
+   "text": "Check any Internet Archive copy against the NARA record; use it to locate material, not to replace the citation .",
+   "modality": "statement",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://archive.org/details/nara-pbb",
+     "domain": "archive.org",
+     "label": "Project Blue Book NARA Microfilm Reels"
+    },
+    {
+     "marker": 3,
+     "href": "https://archive.org/details/roll1_BlueBook_nara/?view=theater",
+     "domain": "archive.org",
+     "label": "Project BLUE BOOK (roll 1"
+    }
+   ]
+  },
+  {
+   "page": "/archives-search/",
+   "text": "In practice, cite both: the record group tells an archivist where the material belongs, and the microfilm publication tells them which reproduction series contains the case .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "Project BLUE BOOK - Unidentified Flying Objects"
+    }
+   ]
+  },
+  {
+   "page": "/archives-search/",
+   "text": "An Internet Archive item is titled “Project Blue Book NARA Microfilm Reels” , and a separate item is labelled “Project Blue Book (roll 1)” .",
+   "modality": "statement",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://archive.org/details/nara-pbb",
+     "domain": "archive.org",
+     "label": "Project Blue Book NARA Microfilm Reels"
+    },
+    {
+     "marker": 3,
+     "href": "https://archive.org/details/roll1_BlueBook_nara/?view=theater",
+     "domain": "archive.org",
+     "label": "Project BLUE BOOK (roll 1"
+    }
+   ]
+  },
+  {
+   "page": "/archives-search/",
+   "text": "A text PDF under the Internet Archive namespace, named NARA-PBB1_text.pdf, is also available as a derivative .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://ia800906.us.archive.org/18/items/nara-pbb/NARA-PBB1_text.pdf",
+     "domain": "ia800906.us.archive.org",
+     "label": "NARA-PBB1_text.pdf"
+    }
+   ]
+  },
+  {
+   "page": "/archives-search/",
+   "text": "Open the Catalog from the NARA Project Blue Book page and search in layers rather than trying to guess a single perfect query .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "Project BLUE BOOK - Unidentified Flying Objects"
+    }
+   ]
+  },
+  {
+   "page": "/archives-search/",
+   "text": "Quote Record Group 341, microfilm publication T1206, the reel number if known, the case name or date and location, and any Catalog identifier you found .",
+   "modality": "reported_fact",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "Project BLUE BOOK - Unidentified Flying Objects"
+    }
+   ]
+  },
+  {
+   "page": "/archives-search/",
+   "text": "Use the reference and reproduction route linked from the NARA research page, and ask for the specific item or a reproduction of the relevant pages .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "Project BLUE BOOK - Unidentified Flying Objects"
+    }
+   ]
+  },
+  {
+   "page": "/archives-search/",
+   "text": "A case from 1947 or another year outside that range should not be expected in this publication .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "Project BLUE BOOK - Unidentified Flying Objects"
+    }
+   ]
+  },
+  {
+   "page": "/archives-search/",
+   "text": "A PDF hosted on uap-archives.com is not a National Archives finding aid and should not be cited as the archival record without a matching NARA description .",
+   "modality": "statement",
+   "markers": [
+    5,
+    6
+   ],
+   "refs": [
+    {
+     "marker": 5,
+     "href": "https://r2.uap-archives.com/d/ca0d462935df80caf383948578a70ae4c6499fdcaae2eeada8d5b99007baf129.pdf",
+     "domain": "r2.uap-archives.com",
+     "label": "PDF on uap-archives.com"
+    },
+    {
+     "marker": 6,
+     "href": "https://r2.uap-archives.com/d/7c54d2335cc604e19be926d799b89e4a535464b179dbbb6169749a2ed4d3b227.pdf",
+     "domain": "r2.uap-archives.com",
+     "label": "PDF on uap-archives.com"
+    }
+   ]
+  },
+  {
+   "page": "/archives-search/",
+   "text": "Internet Archive items are third-party surrogates; they can be incomplete, reordered or unavailable, so retain the NARA citation alongside them .",
+   "modality": "statement",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://archive.org/details/nara-pbb",
+     "domain": "archive.org",
+     "label": "Project Blue Book NARA Microfilm Reels"
+    },
+    {
+     "marker": 3,
+     "href": "https://archive.org/details/roll1_BlueBook_nara/?view=theater",
+     "domain": "archive.org",
+     "label": "Project BLUE BOOK (roll 1"
+    }
+   ]
+  },
+  {
+   "page": "/archives-search/",
+   "text": "A text derivative can misspell a surname or mangle a date; verify the page image before quoting it .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://ia800906.us.archive.org/18/items/nara-pbb/NARA-PBB1_text.pdf",
+     "domain": "ia800906.us.archive.org",
+     "label": "NARA-PBB1_text.pdf"
+    }
+   ]
+  },
+  {
+   "page": "/archives-search/",
+   "text": "Fill the bracketed fields only from the actual Catalog record or microfilm description .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "Project BLUE BOOK - Unidentified Flying Objects"
+    }
+   ]
+  },
+  {
+   "page": "/archives-search/",
+   "text": "If you consulted an Internet Archive surrogate, add a separate note identifying it as a surrogate and retain the NARA citation .",
+   "modality": "statement",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://archive.org/details/nara-pbb",
+     "domain": "archive.org",
+     "label": "Project Blue Book NARA Microfilm Reels"
+    },
+    {
+     "marker": 3,
+     "href": "https://archive.org/details/roll1_BlueBook_nara/?view=theater",
+     "domain": "archive.org",
+     "label": "Project BLUE BOOK (roll 1"
+    }
+   ]
+  }
+ ]
+}

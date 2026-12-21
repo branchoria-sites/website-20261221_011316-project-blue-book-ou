@@ -1,0 +1,19 @@
+{
+ "brand_config_error": "",
+ "brand_name": "Blue Book Records",
+ "brand_tokens_searched": [
+  "blue",
+  "book",
+  "records"
+ ],
+ "full_phrase_match_count": 3,
+ "generated_at": "2026-12-21T01:11:53",
+ "message": "Configured brand appears verbatim in page sources. evidence=index.md: \"...cial-us-ufo/' | relative_url }}\" title=\"blue book records\" aria-label=\"open page: blue book recor...\"; pages/Project_Blue_Book_and_official_US_4a4d27.md: \"...g\" | relative_url }}\" alt=\"hierarchy of blue book records\" data-theme-src-dark=\"{{ \"/assets/image...\"; pages/Project_Blue_Book_and_official_US_4a4d27_nara_blue_book_search_f687e3.md: \"...on used to locate and reproduce project blue book records; using it properly is more reliable tha...\"",
+ "page_sources_scanned": 5,
+ "page_sources_unread": 0,
+ "page_sources_unread_paths": [],
+ "schema_version": 2,
+ "token_match_count": 2,
+ "verdict": "coherent",
+ "warning": false
+}

@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.2",
+  "site": {
+    "id": "l1-20261220-g-blue-book-ufo-archives",
+    "identity_source": "legacy_job_id",
+    "network": "unassigned",
+    "title": "Blue Book Records",
+    "canonical_url": "",
+    "description": "Practical guides on Blue Book Records, organized for fast browsing and comparison.",
+    "primary_focus_id": "",
+    "focus_ids": [],
+    "primary_topic_ids": [],
+    "primary_subject_ids": []
+  },
+  "release_id": "release-1a7616caf3d3fad32bca",
+  "previous_release_id": "",
+  "generated_at": "2026-12-21T01:11:40Z",
+  "entity_entrypoints": [],
+  "pages": [
+    {
+      "id": "l1-20261220-g-blue-book-ufo-archives:page:89b2c750a3fdd581ba738c2e",
+      "logical_id": "project-blue-book-and-official-us-4a4d27",
+      "identity_source": "article_manifest",
+      "canonical_url": "/project-blue-book-and-official-us-ufo/",
+      "title": "Where Project Blue Book Files Live and What They Show",
+      "summary": "Project Blue Book was the US Air Force’s public UFO investigation programme from 1952 to 1969, and its files are the core official US record of the subject for that period.",
+      "hierarchy": {
+        "level": 1,
+        "parent_id": null
+      },
+      "tags": [
+        "project-blue-book-and-official-us-ufo-records"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:68bb33badb17ec02255d5599535291a746ca7c9175ea9934213f9fc1d7b4abdb",
+      "reconciliation_fingerprint": "sha256:599c8d487083973fae92fe32683b34069f99126a70d254785120e01f42465d86",
+      "updated_at": "2026-12-21T01:11:26Z"
+    },
+    {
+      "id": "l1-20261220-g-blue-book-ufo-archives:page:bf0e631ffcb09cba0e4fa6dd",
+      "logical_id": "project-blue-book-and-official-us-4a4d27-blue-book-unidentified-cases-5a99e6",
+      "identity_source": "article_manifest",
+      "canonical_url": "/do-project-blue-books-701-unidentified/",
+      "title": "Unidentified Cases",
+      "summary": "The Air Force left 701 sightings unidentified, but that total reflects incomplete case information rather than proof of extraterrestrial visitations.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l1-20261220-g-blue-book-ufo-archives:page:89b2c750a3fdd581ba738c2e"
+      },
+      "tags": [
+        "project-blue-book-and-official-us-ufo-records",
+        "unidentified-cases"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:55bb5d33cfb415b5b9ce5f224eba55d1d31ddc86c74731c9c3a6cacf0e2d0e9d",
+      "reconciliation_fingerprint": "sha256:14f6f3ad5d95dcccc807830ee4b7f94892bc8f8e58210d36ef9a9a31261473ef",
+      "updated_at": "2026-12-21T01:11:34Z"
+    },
+    {
+      "id": "l1-20261220-g-blue-book-ufo-archives:page:408c92dbb0f8db70031e3d93",
+      "logical_id": "project-blue-book-and-official-us-4a4d27:index",
+      "identity_source": "generated_parent_logical_id",
+      "canonical_url": "/project-blue-book-and-official-us-ufo-records/contents/",
+      "title": "All Topics",
+      "summary": "Guide to sub-topic pages of Project Blue Book and official US UFO records, covering Unidentified Cases and Archives Search.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l1-20261220-g-blue-book-ufo-archives:page:89b2c750a3fdd581ba738c2e"
+      },
+      "tags": [],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:9f84c3132094354939d0dc689e8ae0a4a81f8585f030648127da9c38438b1848",
+      "reconciliation_fingerprint": "sha256:96ccd4408a702ea8136a172dae095b57c121134946e46cda47245514059c5fe3",
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "l1-20261220-g-blue-book-ufo-archives:page:05f58af66656eb33f3a791ac",
+      "logical_id": "project-blue-book-and-official-us-4a4d27-nara-blue-book-search-f687e3",
+      "identity_source": "article_manifest",
+      "canonical_url": "/archives-search/",
+      "title": "Archives Search",
+      "summary": "The National Archives holds the core Blue Book case files, and the practical route runs through Record Group 341 and microfilm T1206.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l1-20261220-g-blue-book-ufo-archives:page:89b2c750a3fdd581ba738c2e"
+      },
+      "tags": [
+        "project-blue-book-and-official-us-ufo-records",
+        "archives-search"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:eecb685ae01b7593900b16d2c0308461120ad30bc2a522fc022cc4c717001ebe",
+      "reconciliation_fingerprint": "sha256:39d0661ca7fe84098839680ae7fe8dbb1a6835f4e1c5cd69f4561bd71fd8f86a",
+      "updated_at": "2026-12-21T01:11:29Z"
+    }
+  ]
+}

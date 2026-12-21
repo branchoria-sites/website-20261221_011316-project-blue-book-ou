@@ -1,0 +1,539 @@
+{
+ "nodes": [
+  {
+   "id": "/project-blue-book-and-official-us-ufo/",
+   "label": "Where Project Blue Book Files Live and What They Show",
+   "kind": "page",
+   "words": 1066
+  },
+  {
+   "id": "/do-project-blue-books-701-unidentified/",
+   "label": "Do Project Blue Book's 701 Unidentified Cases Prove UFOs?",
+   "kind": "page",
+   "words": 1557
+  },
+  {
+   "id": "/archives-search/",
+   "label": "How to Search Project Blue Book Files in the National Archives",
+   "kind": "page",
+   "words": 1233
+  }
+ ],
+ "edges": [
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "/archives-search/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "/do-project-blue-books-701-unidentified/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://en.wikipedia.org/wiki/Investigation_of_UFO_reports_by_the_United_States_government",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://en.wikipedia.org/wiki/Project_Blue_Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://en.wikipedia.org/wiki/Roswell_incident",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://www.archives.gov/foia/ufos.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://www.osi.af.mil/News/Features/Display/Article/2302429/project-blue-book-part-1-ufo-reports/",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://vault.fbi.gov/Project%20Blue%20Book%20%28UFO%29",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://vault.fbi.gov/Project%20Blue%20Book%20%28UFO%29%20/Project%20Blue%20Book%20%28UFO%29%20Part%2001%20%28Final%29/view",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://vault.fbi.gov/Project%20Blue%20Book%20%28UFO%29",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Project_Blue_Book%2C_BBA-PBSR1-300.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://www.osi.af.mil/News/Features/Display/Article/2302429/project-blue-book-part-1-ufo-reports/",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://vault.fbi.gov/Project%20Blue%20Book%20%28UFO%29",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://vault.fbi.gov/Project%20Blue%20Book%20%28UFO%29%20/Project%20Blue%20Book%20%28UFO%29%20Part%2001%20%28Final%29/view",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://en.wikipedia.org/wiki/The_Black_Vault",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://www.archives.gov/foia/ufos.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://vault.fbi.gov/Project%20Blue%20Book%20%28UFO%29",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://en.wikipedia.org/wiki/The_Black_Vault",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://en.wikipedia.org/wiki/United_States_UFO_files",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://vault.fbi.gov/Project%20Blue%20Book%20%28UFO%29",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://en.wikipedia.org/wiki/The_Black_Vault",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://en.wikipedia.org/wiki/Roswell_incident",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://vault.fbi.gov/Project%20Blue%20Book%20%28UFO%29",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://vault.fbi.gov/Project%20Blue%20Book%20%28UFO%29%20/Project%20Blue%20Book%20%28UFO%29%20Part%2001%20%28Final%29/view",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://www.osi.af.mil/News/Features/Display/Article/2302429/project-blue-book-part-1-ufo-reports/",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://en.wikipedia.org/wiki/The_Black_Vault",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Project_Blue_Book%2C_BBA-PBSR1-300.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://en.wikipedia.org/wiki/Project_Blue_Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://en.wikipedia.org/wiki/United_States_UFO_files",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-and-official-us-ufo/",
+   "target": "https://en.wikipedia.org/wiki/Investigation_of_UFO_reports_by_the_United_States_government",
+   "kind": "cites"
+  },
+  {
+   "source": "/do-project-blue-books-701-unidentified/",
+   "target": "/archives-search/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/do-project-blue-books-701-unidentified/",
+   "target": "/project-blue-book-and-official-us-ufo/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/do-project-blue-books-701-unidentified/",
+   "target": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/source/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/do-project-blue-books-701-unidentified/",
+   "target": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/source/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/do-project-blue-books-701-unidentified/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/do-project-blue-books-701-unidentified/",
+   "target": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/source/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/do-project-blue-books-701-unidentified/",
+   "target": "https://en.wikipedia.org/wiki/Project_Blue_Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/do-project-blue-books-701-unidentified/",
+   "target": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/source/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/do-project-blue-books-701-unidentified/",
+   "target": "https://en.wikipedia.org/wiki/Project_Blue_Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/do-project-blue-books-701-unidentified/",
+   "target": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/source/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/do-project-blue-books-701-unidentified/",
+   "target": "https://www.nsa.gov/portals/75/documents/news-features/declassified-documents/ufo/usaf_fact_sheet_95_03.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/do-project-blue-books-701-unidentified/",
+   "target": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/source/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/do-project-blue-books-701-unidentified/",
+   "target": "https://www.pararational.com/encyclopedia/project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/do-project-blue-books-701-unidentified/",
+   "target": "https://uapedia.ai/wiki/project-blue-book-the-file-cabinet-that-shaped-uap-history/",
+   "kind": "cites"
+  },
+  {
+   "source": "/do-project-blue-books-701-unidentified/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/do-project-blue-books-701-unidentified/",
+   "target": "https://en.wikipedia.org/wiki/Project_Blue_Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/do-project-blue-books-701-unidentified/",
+   "target": "https://en.wikipedia.org/wiki/Project_Blue_Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/do-project-blue-books-701-unidentified/",
+   "target": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/source/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/do-project-blue-books-701-unidentified/",
+   "target": "https://en.wikipedia.org/wiki/Project_Blue_Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/do-project-blue-books-701-unidentified/",
+   "target": "https://en.wikipedia.org/wiki/Project_Blue_Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/do-project-blue-books-701-unidentified/",
+   "target": "https://en.wikipedia.org/wiki/Project_Blue_Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/do-project-blue-books-701-unidentified/",
+   "target": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+   "kind": "cites"
+  },
+  {
+   "source": "/do-project-blue-books-701-unidentified/",
+   "target": "https://en.wikipedia.org/wiki/Project_Blue_Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/do-project-blue-books-701-unidentified/",
+   "target": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/source/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/do-project-blue-books-701-unidentified/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/do-project-blue-books-701-unidentified/",
+   "target": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/source/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/do-project-blue-books-701-unidentified/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/do-project-blue-books-701-unidentified/",
+   "target": "https://en.wikipedia.org/wiki/Project_Blue_Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/do-project-blue-books-701-unidentified/",
+   "target": "https://iagomorrow.substack.com/p/supplementary-project-blue-book-the",
+   "kind": "cites"
+  },
+  {
+   "source": "/archives-search/",
+   "target": "/do-project-blue-books-701-unidentified/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/archives-search/",
+   "target": "/project-blue-book-and-official-us-ufo/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/archives-search/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/archives-search/",
+   "target": "https://archive.org/details/nara-pbb",
+   "kind": "cites"
+  },
+  {
+   "source": "/archives-search/",
+   "target": "https://archive.org/details/roll1_BlueBook_nara/?view=theater",
+   "kind": "cites"
+  },
+  {
+   "source": "/archives-search/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/archives-search/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/archives-search/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/archives-search/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/archives-search/",
+   "target": "https://archive.org/details/nara-pbb",
+   "kind": "cites"
+  },
+  {
+   "source": "/archives-search/",
+   "target": "https://archive.org/details/roll1_BlueBook_nara/?view=theater",
+   "kind": "cites"
+  },
+  {
+   "source": "/archives-search/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/archives-search/",
+   "target": "https://archive.org/details/nara-pbb",
+   "kind": "cites"
+  },
+  {
+   "source": "/archives-search/",
+   "target": "https://archive.org/details/roll1_BlueBook_nara/?view=theater",
+   "kind": "cites"
+  },
+  {
+   "source": "/archives-search/",
+   "target": "https://ia800906.us.archive.org/18/items/nara-pbb/NARA-PBB1_text.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/archives-search/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/archives-search/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/archives-search/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/archives-search/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/archives-search/",
+   "target": "https://r2.uap-archives.com/d/ca0d462935df80caf383948578a70ae4c6499fdcaae2eeada8d5b99007baf129.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/archives-search/",
+   "target": "https://r2.uap-archives.com/d/7c54d2335cc604e19be926d799b89e4a535464b179dbbb6169749a2ed4d3b227.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/archives-search/",
+   "target": "https://archive.org/details/nara-pbb",
+   "kind": "cites"
+  },
+  {
+   "source": "/archives-search/",
+   "target": "https://archive.org/details/roll1_BlueBook_nara/?view=theater",
+   "kind": "cites"
+  },
+  {
+   "source": "/archives-search/",
+   "target": "https://ia800906.us.archive.org/18/items/nara-pbb/NARA-PBB1_text.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/archives-search/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/archives-search/",
+   "target": "https://archive.org/details/nara-pbb",
+   "kind": "cites"
+  },
+  {
+   "source": "/archives-search/",
+   "target": "https://archive.org/details/roll1_BlueBook_nara/?view=theater",
+   "kind": "cites"
+  }
+ ]
+}

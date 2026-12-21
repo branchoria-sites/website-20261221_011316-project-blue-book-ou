@@ -1,0 +1,100 @@
+{
+  "generated_at_utc": "2026-12-21T01:11:54.005089Z",
+  "mode": "warn_only",
+  "summary": {
+    "pages_with_stage2_metadata": 3,
+    "pages_with_zero_infographics": 1,
+    "pages_review_recommended": 1,
+    "warning_reason_counts": {
+      "missing_infographic_metadata": 1
+    }
+  },
+  "pages": [
+    {
+      "basename": "Project_Blue_Book_and_official_US_4a4d27_index",
+      "title": "Project Blue Book and official US UFO records: All Topics",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "Project_Blue_Book_and_official_US_4a4d27",
+      "title": "Where Project Blue Book Files Live and What They Show",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_chain",
+        "pyramid_levels",
+        "grid_stats"
+      ],
+      "roles": [
+        "chronology",
+        "taxonomy",
+        "data"
+      ],
+      "titles": [
+        "Project Blue Book Time line",
+        "Hierarchy of Blue Book Records",
+        "Blue Book Sighting Statistics"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.333,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Project_Blue_Book_and_official_US_4a4d27_blue_book_unidentified_cases_5a99e6",
+      "title": "Do Project Blue Book's 701 Unidentified Cases Prove UFOs?",
+      "infographic_count": 3,
+      "templates": [
+        "list_vertical",
+        "fact_box_sidebar",
+        "timeline_history"
+      ],
+      "roles": [
+        "summary",
+        "summary",
+        "chronology"
+      ],
+      "titles": [
+        "Project Blue Book 1947–1969 Statistics",
+        "The Unidentified 701 Data Quality",
+        "Researching Blue Book Archives"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.25,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Project_Blue_Book_and_official_US_4a4d27_nara_blue_book_search_f687e3",
+      "title": "How to Search Project Blue Book Files in the National Archives",
+      "infographic_count": 3,
+      "templates": [
+        "process_steps",
+        "versus",
+        "cards_grid"
+      ],
+      "roles": [
+        "process",
+        "comparison",
+        "summary"
+      ],
+      "titles": [
+        "Locating Project Blue Book Records",
+        "Official Records vs. Convenience Copies",
+        "Project Blue Book Search Pitfalls"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.429,
+      "review_recommended": false,
+      "warning_reasons": []
+    }
+  ]
+}

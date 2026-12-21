@@ -1,0 +1,354 @@
+{
+  "generated_at_utc": "2026-12-21T01:11:54.013626Z",
+  "report_schema_version": 1,
+  "summary": {
+    "total_pages_with_permalink": 4,
+    "visible_pages": 4,
+    "hidden_pages": 0,
+    "hidden_topic_index_pages": 0,
+    "hidden_flagged_pages": 0,
+    "visible_pages_without_inbound_links": 0,
+    "visible_orphan_pages": 0,
+    "visible_pages_with_empty_branch_sections": 0,
+    "visible_pages_with_missing_parent_target": 0,
+    "branch_navigation_coverage_percent": 100.0,
+    "inline_internal_edge_count": 9,
+    "inline_internal_target_page_count": 3,
+    "visible_pages_gaining_inbound_from_inline_links": 0,
+    "visible_pages_without_inline_inbound_links": 1,
+    "visible_pages_with_inline_outbound_links": 4,
+    "visible_pages_without_inline_outbound_links": 0,
+    "average_inline_inbound_links_per_visible_page": 2.25,
+    "unresolved_inline_internal_target_count": 0,
+    "related_report_edge_count": 9,
+    "related_report_cross_root_edge_count": 0,
+    "related_report_target_page_count": 4,
+    "visible_pages_with_related_report_panel": 3,
+    "visible_pages_without_related_report_panel": 1,
+    "related_report_panel_coverage_percent": 75.0,
+    "average_related_report_links_per_visible_page": 2.25,
+    "unresolved_related_report_target_count": 0,
+    "sample_edge_count": 29
+  },
+  "samples": {
+    "visible_without_inbound_links": [],
+    "visible_orphan_pages": [],
+    "visible_empty_branch_sections": [],
+    "visible_missing_parent_target": [],
+    "visible_gaining_inbound_from_inline_links": [],
+    "visible_without_inline_inbound_links": [
+      {
+        "basename": "Project_Blue_Book_and_official_US_4a4d27_index",
+        "title": "All Topics",
+        "permalink": "/project-blue-book-and-official-us-ufo-records/contents/"
+      }
+    ],
+    "visible_without_inline_outbound_links": [],
+    "visible_without_related_report_panel": [
+      {
+        "basename": "Project_Blue_Book_and_official_US_4a4d27_index",
+        "title": "All Topics",
+        "permalink": "/project-blue-book-and-official-us-ufo-records/contents/"
+      }
+    ],
+    "top_inline_internal_targets": [
+      {
+        "basename": "Project_Blue_Book_and_official_US_4a4d27",
+        "title": "Where Project Blue Book Files Live and What They Show",
+        "permalink": "/project-blue-book-and-official-us-ufo/",
+        "inline_inbound_count": 3
+      },
+      {
+        "basename": "Project_Blue_Book_and_official_US_4a4d27_blue_book_unidentified_cases_5a99e6",
+        "title": "Unidentified Cases",
+        "permalink": "/do-project-blue-books-701-unidentified/",
+        "inline_inbound_count": 3
+      },
+      {
+        "basename": "Project_Blue_Book_and_official_US_4a4d27_nara_blue_book_search_f687e3",
+        "title": "Archives Search",
+        "permalink": "/archives-search/",
+        "inline_inbound_count": 3
+      }
+    ],
+    "top_related_report_targets": [
+      {
+        "basename": "Project_Blue_Book_and_official_US_4a4d27_index",
+        "title": "All Topics",
+        "permalink": "/project-blue-book-and-official-us-ufo-records/contents/",
+        "related_panel_inbound_count": 3
+      },
+      {
+        "basename": "Project_Blue_Book_and_official_US_4a4d27",
+        "title": "Where Project Blue Book Files Live and What They Show",
+        "permalink": "/project-blue-book-and-official-us-ufo/",
+        "related_panel_inbound_count": 2
+      },
+      {
+        "basename": "Project_Blue_Book_and_official_US_4a4d27_blue_book_unidentified_cases_5a99e6",
+        "title": "Unidentified Cases",
+        "permalink": "/do-project-blue-books-701-unidentified/",
+        "related_panel_inbound_count": 2
+      },
+      {
+        "basename": "Project_Blue_Book_and_official_US_4a4d27_nara_blue_book_search_f687e3",
+        "title": "Archives Search",
+        "permalink": "/archives-search/",
+        "related_panel_inbound_count": 2
+      }
+    ],
+    "unresolved_inline_internal_targets": [],
+    "unresolved_related_report_targets": [],
+    "edge_samples": [
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27",
+        "to": "Project_Blue_Book_and_official_US_4a4d27_blue_book_unidentified_cases_5a99e6",
+        "type": "child"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27",
+        "to": "Project_Blue_Book_and_official_US_4a4d27_index",
+        "type": "child"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27",
+        "to": "Project_Blue_Book_and_official_US_4a4d27_nara_blue_book_search_f687e3",
+        "type": "child"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27_nara_blue_book_search_f687e3",
+        "to": "Project_Blue_Book_and_official_US_4a4d27",
+        "type": "parent"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27_nara_blue_book_search_f687e3",
+        "to": "Project_Blue_Book_and_official_US_4a4d27_blue_book_unidentified_cases_5a99e6",
+        "type": "sibling"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27_nara_blue_book_search_f687e3",
+        "to": "Project_Blue_Book_and_official_US_4a4d27",
+        "type": "ancestor"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27_blue_book_unidentified_cases_5a99e6",
+        "to": "Project_Blue_Book_and_official_US_4a4d27",
+        "type": "parent"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27_blue_book_unidentified_cases_5a99e6",
+        "to": "Project_Blue_Book_and_official_US_4a4d27_nara_blue_book_search_f687e3",
+        "type": "sibling"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27_blue_book_unidentified_cases_5a99e6",
+        "to": "Project_Blue_Book_and_official_US_4a4d27",
+        "type": "ancestor"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27_index",
+        "to": "Project_Blue_Book_and_official_US_4a4d27",
+        "type": "parent"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27_index",
+        "to": "Project_Blue_Book_and_official_US_4a4d27",
+        "type": "ancestor"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27",
+        "to": "Project_Blue_Book_and_official_US_4a4d27_nara_blue_book_search_f687e3",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27",
+        "to": "Project_Blue_Book_and_official_US_4a4d27_blue_book_unidentified_cases_5a99e6",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27_nara_blue_book_search_f687e3",
+        "to": "Project_Blue_Book_and_official_US_4a4d27",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27_nara_blue_book_search_f687e3",
+        "to": "Project_Blue_Book_and_official_US_4a4d27_blue_book_unidentified_cases_5a99e6",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27_blue_book_unidentified_cases_5a99e6",
+        "to": "Project_Blue_Book_and_official_US_4a4d27",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27_blue_book_unidentified_cases_5a99e6",
+        "to": "Project_Blue_Book_and_official_US_4a4d27_nara_blue_book_search_f687e3",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27_index",
+        "to": "Project_Blue_Book_and_official_US_4a4d27",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27_index",
+        "to": "Project_Blue_Book_and_official_US_4a4d27_blue_book_unidentified_cases_5a99e6",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27_index",
+        "to": "Project_Blue_Book_and_official_US_4a4d27_nara_blue_book_search_f687e3",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27",
+        "to": "Project_Blue_Book_and_official_US_4a4d27_blue_book_unidentified_cases_5a99e6",
+        "type": "related_report"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27",
+        "to": "Project_Blue_Book_and_official_US_4a4d27_nara_blue_book_search_f687e3",
+        "type": "related_report"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27",
+        "to": "Project_Blue_Book_and_official_US_4a4d27_index",
+        "type": "related_report"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27_nara_blue_book_search_f687e3",
+        "to": "Project_Blue_Book_and_official_US_4a4d27",
+        "type": "related_report"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27_nara_blue_book_search_f687e3",
+        "to": "Project_Blue_Book_and_official_US_4a4d27_blue_book_unidentified_cases_5a99e6",
+        "type": "related_report"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27_nara_blue_book_search_f687e3",
+        "to": "Project_Blue_Book_and_official_US_4a4d27_index",
+        "type": "related_report"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27_blue_book_unidentified_cases_5a99e6",
+        "to": "Project_Blue_Book_and_official_US_4a4d27",
+        "type": "related_report"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27_blue_book_unidentified_cases_5a99e6",
+        "to": "Project_Blue_Book_and_official_US_4a4d27_nara_blue_book_search_f687e3",
+        "type": "related_report"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27_blue_book_unidentified_cases_5a99e6",
+        "to": "Project_Blue_Book_and_official_US_4a4d27_index",
+        "type": "related_report"
+      }
+    ],
+    "inline_edge_samples": [
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27",
+        "to": "Project_Blue_Book_and_official_US_4a4d27_nara_blue_book_search_f687e3",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27",
+        "to": "Project_Blue_Book_and_official_US_4a4d27_blue_book_unidentified_cases_5a99e6",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27_nara_blue_book_search_f687e3",
+        "to": "Project_Blue_Book_and_official_US_4a4d27",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27_nara_blue_book_search_f687e3",
+        "to": "Project_Blue_Book_and_official_US_4a4d27_blue_book_unidentified_cases_5a99e6",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27_blue_book_unidentified_cases_5a99e6",
+        "to": "Project_Blue_Book_and_official_US_4a4d27",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27_blue_book_unidentified_cases_5a99e6",
+        "to": "Project_Blue_Book_and_official_US_4a4d27_nara_blue_book_search_f687e3",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27_index",
+        "to": "Project_Blue_Book_and_official_US_4a4d27",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27_index",
+        "to": "Project_Blue_Book_and_official_US_4a4d27_blue_book_unidentified_cases_5a99e6",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27_index",
+        "to": "Project_Blue_Book_and_official_US_4a4d27_nara_blue_book_search_f687e3",
+        "type": "inline_internal"
+      }
+    ],
+    "related_report_edge_samples": [
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27",
+        "to": "Project_Blue_Book_and_official_US_4a4d27_blue_book_unidentified_cases_5a99e6",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27",
+        "to": "Project_Blue_Book_and_official_US_4a4d27_nara_blue_book_search_f687e3",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27",
+        "to": "Project_Blue_Book_and_official_US_4a4d27_index",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27_nara_blue_book_search_f687e3",
+        "to": "Project_Blue_Book_and_official_US_4a4d27",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27_nara_blue_book_search_f687e3",
+        "to": "Project_Blue_Book_and_official_US_4a4d27_blue_book_unidentified_cases_5a99e6",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27_nara_blue_book_search_f687e3",
+        "to": "Project_Blue_Book_and_official_US_4a4d27_index",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27_blue_book_unidentified_cases_5a99e6",
+        "to": "Project_Blue_Book_and_official_US_4a4d27",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27_blue_book_unidentified_cases_5a99e6",
+        "to": "Project_Blue_Book_and_official_US_4a4d27_nara_blue_book_search_f687e3",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Project_Blue_Book_and_official_US_4a4d27_blue_book_unidentified_cases_5a99e6",
+        "to": "Project_Blue_Book_and_official_US_4a4d27_index",
+        "type": "related_report",
+        "cross_root": false
+      }
+    ]
+  },
+  "findings": []
+}
