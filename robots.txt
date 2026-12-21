@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://branchoria-sites.github.io/website-20261221_011316-project-blue-book-ou/sitemap.xml
+Sitemap: http://blue-book-records.branchoria.com/sitemap.xml
